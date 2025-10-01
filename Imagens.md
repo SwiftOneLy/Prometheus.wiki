@@ -9,3 +9,7 @@
  # Soldagem das Peças
 <img width="475" height="637" alt="Robo03" src="https://github.com/user-attachments/assets/ba8f4f1d-60c1-4f6e-bed1-c514c902e403" />
 
+# Arduino testado e ligado
+<img width="443" height="580" alt="roboligado" src="https://github.com/user-attachments/assets/ef77ef5d-8459-4d2b-a9d1-3fb614d369e0" />
+
+
