@@ -14,6 +14,10 @@ PASSO - 4 Com os motores testados e funcionando, comece a montagem das rodas com
 
 PASSO - 5 Após fixar as rodas com os motores, instalar a roda boba na parte da frente do chassis.
 
-PASSO - 6 Após fixar colamos o arduino e a protoboard e o encaixe das pilhas no chassis
+PASSO - 6 Após fixar, colar o arduino e a protoboard e o encaixe das pilhas no chassis
 
-PASSO - 7 ...
+PASSO - 7 Colocar o Sensor Ultrassonico no chassis, junto com o molde.
+
+PASSO - 8 Conectar os fios no arduino e ao apertao o botão, o arduino deve ligar.
+
+PASSO - 9 ...
