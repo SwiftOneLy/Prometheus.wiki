@@ -20,4 +20,14 @@ PASSO - 7 Colocar o Sensor Ultrassonico no chassis, junto com o molde.
 
 PASSO - 8 Conectar os fios no arduino e ao apertao o botão, o arduino deve ligar.
 
-PASSO - 9 ...
+PASSO - 9 Codificar os funções para ele andar no Arduino IDE.
+
+PASSO - 10 Mandar o codigo para o arduino e testar.
+
+PASSO - 11 Colocar o sensor na frente do Robo para verificar os obstaculos.
+
+PASSO - 12 Montar o sensor no arduino e na protoboard.
+
+PASSO - 13 Codificar o sensor para verificar obstaculos
+
+PASSO - 14 Testar o sensor na pratica.
