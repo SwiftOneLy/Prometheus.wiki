@@ -1,2 +1,2 @@
-# Biblioteca utilizada
- Para este projeto nos utilizamos a biblioteca Distance.sensor por Tin Dao, a biblioteca traz funcionalidades do HC-SR04 o sensor ultrassonico, usando a função "sensor.tick".
+# Descrição da biblioteca utilizada:
+Neste projeto foi utilizada a biblioteca DistanceSensor, desenvolvida por Tin Dao. Essa biblioteca facilita o uso do sensor ultrassônico HC-SR04, fornecendo funções prontas para medição de distância. A principal função utilizada foi sensor.tick(), responsável por atualizar as leituras do sensor de forma prática e eficiente.
