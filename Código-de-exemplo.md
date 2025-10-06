@@ -9,8 +9,6 @@ constexpr int EchoPin = 12;
 
 DistanceSensor<TrigPin, EchoPin> sensor;
 
-bool girou;
-
 void setup() {
   // Echo: pin12 / Trig: pin11
   Serial.begin(9600);
@@ -39,8 +37,6 @@ void loop() {
   Serial.print("Distancia do proximo obstaculo: ");
   Serial.print(distancia);
   Serial.println("cm");
-
-  // andarPraFrente();
 
   if(distancia == -2) {
     parar();
@@ -94,21 +90,4 @@ void parar() {
   digitalWrite(9, LOW);
   digitalWrite(10, LOW);
 }
-
-void movimentosDeTeste() {
-  andarPraFrente();
-
-  delay(1800);
-
-  andarPraTras();
-
-  delay(1800);
-
-  andarPraDireita();
-
-  delay(1200);
-
-  andarPraEsquerda();
-
-  delay(1200);
 }```
