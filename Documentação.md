@@ -1,33 +1,48 @@
-# Documentação
+# Etapas de Montagem
 
-### Montagem do Robô - PROMETHEUS
+ PASSO 1: <br>
+Separe todas as peças necessárias para a montagem do robô, garantindo que nenhum componente esteja faltando.
 
-Materiais utilizados para a montagem
+ PASSO 2: <br>
+Verifique a voltagem das pilhas (1.5V cada) com o auxílio do multímetro para confirmar que estão em boas condições.
 
-PASSO - 1 Separar todas as peças necessaria para a montagem do Robô 
+ PASSO 3: <br>
+Monte os motores nas rodas e realize um teste de funcionamento, certificando-se de que ambos giram corretamente.
 
-PASSO - 2 Verificar a voltagem das Pilhas.
+ PASSO 4: <br>
+Com os motores testados, fixe as rodas com os motores no chassi, garantindo boa estabilidade.
 
-PASSO - 3 Montar os motores nas rodas e fazer o teste para saber se os motores estão ok.
+ PASSO 5: <br>
+Instale a roda boba na parte frontal do chassi para proporcionar equilíbrio e facilidade de movimento.
 
-PASSO - 4 Com os motores testados e funcionando, comece a montagem das rodas com os motores já instalados no chassis.
+PASSO 6: <br>
+Cole o Arduino, a protoboard e o suporte de pilhas sobre o chassi utilizando fita dupla-face.
 
-PASSO - 5 Após fixar as rodas com os motores, instalar a roda boba na parte da frente do chassis.
+ PASSO 7: <br>
+Fixe o sensor ultrassônico HC-SR04 na parte frontal do robô, utilizando o molde adequado.
 
-PASSO - 6 Após fixar, colar o arduino e a protoboard e o encaixe das pilhas no chassis
+ PASSO 8: <br>
+Conecte todos os fios entre o Arduino, motores e fonte de energia. Ao pressionar o botão de energia, o Arduino deve ligar corretamente.
 
-PASSO - 7 Colocar o Sensor Ultrassonico no chassis, junto com o molde.
+ PASSO 9: <br>
+Abra a IDE do Arduino e codifique as funções de movimentação do robô (para frente, para trás, esquerda e direita).
 
-PASSO - 8 Conectar os fios no arduino e ao apertao o botão, o arduino deve ligar.
+ PASSO 10: <br>
+Envie o código para o Arduino e realize um teste de locomoção.
 
-PASSO - 9 Codificar os funções para ele andar no Arduino IDE.
+ PASSO 11: <br>
+Posicione o sensor ultrassônico na parte frontal do robô para detectar obstáculos.
 
-PASSO - 10 Mandar o codigo para o arduino e testar.
+ PASSO 12: <br>
+Conecte o sensor HC-SR04 à protoboard e ao Arduino, de acordo com o esquema elétrico.
 
-PASSO - 11 Colocar o sensor na frente do Robo para verificar os obstaculos.
+ PASSO 13: <br>
+Implemente o código do sensor para medir distâncias e detectar obstáculos durante o movimento.
 
-PASSO - 12 Montar o sensor no arduino e na protoboard.
+ PASSO 14: <br>
+Teste o sensor na prática, observando se o robô consegue identificar e desviar de obstáculos corretamente.
 
-PASSO - 13 Codificar o sensor para verificar obstaculos
+## Dica Final
 
-PASSO - 14 Testar o sensor na pratica.
+Durante a montagem, mantenha o uso da manta antiestática para evitar danos aos componentes eletrônicos.
+Reforce as conexões com fita isolante e solda ou jumpers firmes para evitar mau contato durante os testes.
