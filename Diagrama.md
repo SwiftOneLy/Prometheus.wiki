@@ -1,6 +1,6 @@
 # Diagrama TinkerCad
 
-<img width="1440" height="676" alt="Prometheus (2)" src="https://github.com/user-attachments/assets/f1fa0783-4802-45d9-b9b0-ec8290fef2a8" />
+<img width="900" height="650" alt="Prometheus (2)" src="https://github.com/user-attachments/assets/f1fa0783-4802-45d9-b9b0-ec8290fef2a8" />
 
 ### Testes e Simulações
 Durante o desenvolvimento do projeto Prometheus, utilizamos a plataforma Tinkercad para realizar testes de diagrama eletrônico e execução de código.
